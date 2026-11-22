@@ -1,0 +1,2 @@
+# FF11ItemViewer
+FFXIの所持アイテムをPC上で見やすく確認するビューアー
